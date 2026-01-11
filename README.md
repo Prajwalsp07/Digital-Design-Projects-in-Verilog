@@ -5,15 +5,15 @@ This repository contains a collection of digital design projects developed in Ve
 Language: Verilog HDL (IEEE Std 1364-2001)
 Simulator: EDA Playground (e.g., Icarus Verilog, Synopsys VCS, etc.)
 Waveform Viewer: GTKWave (where applicable)
+
 📁 Project Structure
 Each folder contains the following:
-
 Verilog source files (.v)
 Testbenches for functional verification
 Simulation files, etc.
+
 📋 List of Digital Designs
 Below are the Verilog modules currently available in this repository:
-
  All logic gates including NOT, AND, OR, NAND, NOR, XOR, XNOR
  Combinational Circuits including Half Adder, Full Adder, Multiplexers, Encoder, Decoder, Binary to Gray Conv, Gray to Binary Conv, Bidirectional Buffer, etc.
  Sequential Circuits including Flip Flops (SR, JK, D, T), Synchronizer, etc
@@ -21,7 +21,6 @@ Below are the Verilog modules currently available in this repository:
  16x8 Dual Port RAM (Single Clock+Testcases, Two Clock, and with Self-Checking Testbench), etc.
  8x8 Synchronous FIFO Design (With testcases and self-checking testbench), etc.
  110100 Sequence Detector FSM Design, etc.
- More coming soon...
 ✨ Feel free to contribute by improving the designs, adding testbenches, or suggesting new modules.
 
 How to Run this Projects?
